@@ -1,0 +1,9 @@
+services:
+  simulador-memoria:
+    build: .
+    container_name: simulador_administracion_memoria
+    ports:
+      - "6080:6080"   # Interfaz grafica via navegador (noVNC)
+      - "5900:5900"   # VNC nativo, opcional (ej. con un visor VNC)
+    stdin_open: true
+    tty: true

@@ -1,0 +1,3 @@
+# Direcciones virtuales de ejemplo para traducir.
+# Usar con: memoria virtual = 1024 bytes, tamaño de pagina = 64 bytes, 4 marcos.
+10,70,200,1000,10,300,900
